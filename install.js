@@ -8,6 +8,6 @@
     if (me !== to && pasted(me)) fm.remove(me);
     Safari.open("scriptable:///run/" + encodeURIComponent(NAME));
   } catch (e) {
-    const a = new Alert(); a.title = sv ? "Det gick inte att lägga till Wellness" : "Wellness could not be added"; a.message = (sv ? "Gå tillbaka till sidan, öppna Det fungerar inte och tryck på Ladda ner filen i stället.\n\n" : "Go back to the page, open It does not work and tap Download the file instead.\n\n") + e; a.addAction("OK"); await a.present();
+    const a = new Alert(); a.title = sv ? "Det gick inte att lägga till Wellness" : "Wellness could not be added"; a.message = (sv ? "Gå tillbaka till sidan, öppna Installationen fungerar inte och tryck på Ladda ner filen i stället.\n\n" : "Go back to the page, open The installation does not work and tap Download the file instead.\n\n") + e; a.addAction("OK"); await a.present();
   }
 })()
